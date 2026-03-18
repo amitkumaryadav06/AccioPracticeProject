@@ -1,0 +1,10 @@
+#heading{
+    text-align: left;
+}
+#container{
+ display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px auto;  ;
+    border: 1px solid black;
+}
